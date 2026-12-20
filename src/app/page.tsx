@@ -42,7 +42,7 @@ const projects = [
     visual: "djezzy",
   },
   {
-    number: "01",
+    number: "03",
     name: "Showshul",
     type: "Social commerce · Mobile",
     description:
@@ -53,7 +53,7 @@ const projects = [
     image: "/projects/showshul.jpeg",
   },
   {
-    number: "02",
+    number: "04",
     name: "Irantasker",
     type: "Local services · Marketplace",
     description:
@@ -64,7 +64,7 @@ const projects = [
     image: "/projects/marketplace.webp",
   },
   {
-    number: "03",
+    number: "05",
     name: "E-commerce app",
     type: "Commerce · Payments",
     description:
@@ -75,7 +75,7 @@ const projects = [
     image: "/projects/ecommerce.webp",
   },
   {
-    number: "04",
+    number: "06",
     name: "Endoscopy community",
     type: "Professional community · Mobile",
     description:
