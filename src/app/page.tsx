@@ -364,6 +364,9 @@ export default function HomePage() {
             Have an opportunity, a project or an interesting problem to solve?
             Send me a message.
           </p>
+          <a className="email-direct" href="mailto:visheshsharma01232@gmail.com">
+            <Mail size={16} /> visheshsharma01232@gmail.com <ArrowUpRight size={14} />
+          </a>
         </div>
         <form
           action="https://formsubmit.co/9e9d67fbeea95505c53786ace131c4b5"
