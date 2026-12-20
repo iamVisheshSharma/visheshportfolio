@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowDownRight,
-  ArrowRight,
   ArrowUpRight,
   BriefcaseBusiness,
   Code2,
@@ -29,6 +28,7 @@ const projects = [
       "Implemented a printer-support native module to connect the React Native application with device printing capabilities, supporting the operational needs of the sales workflow.",
     stack: ["React Native", "iOS", "Android", "Native Modules", "PAX", "SUNMI", "Printing"],
     visual: "ooredoo",
+    image: "",
   },
   {
     number: "02",
@@ -40,6 +40,7 @@ const projects = [
       "Implemented mobile OCR using Google-powered services to extract customer information from documents. Also designed and integrated mobile analytics, and redesigned additional application sections.",
     stack: ["React Native", "OCR", "Google Mobile Services", "Mobile Analytics", "UI Redesign"],
     visual: "djezzy",
+    image: "",
   },
   {
     number: "03",
@@ -51,6 +52,7 @@ const projects = [
       "Worked across mobile UI flows and integrations for a richer shopping and content experience.",
     stack: ["React Native", "Redux", "Firebase", "Google Places", "Amazon IVS"],
     image: "/projects/showshul.jpeg",
+    visual: null,
   },
   {
     number: "04",
@@ -62,6 +64,7 @@ const projects = [
       "Built mobile marketplace experiences and integrated API-driven application state.",
     stack: ["React Native", "Redux", "RTK Query"],
     image: "/projects/marketplace.webp",
+    visual: null,
   },
   {
     number: "05",
@@ -73,6 +76,7 @@ const projects = [
       "Worked on shopping flows and payment-related application experiences.",
     stack: ["React Native", "Firebase", "Stripe"],
     image: "/projects/ecommerce.webp",
+    visual: null,
   },
   {
     number: "06",
