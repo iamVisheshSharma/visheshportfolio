@@ -38,7 +38,7 @@ const projects = [
       "An internal customer-service application used by Djezzy teams, with mobile-first customer information capture to support customer onboarding.",
     contribution:
       "Implemented mobile OCR using Google-powered services to extract customer information from documents. Also designed and integrated mobile analytics, and redesigned additional application sections.",
-    stack: ["React Native", "OCR", "Google Mobile Services", "Mobile Analytics", "UI Redesign"],
+    stack: ["React Native", "Google ML Kit Text Recognition", "OCR", "Mobile Analytics", "UI Redesign"],
     visual: "djezzy",
     image: "",
   },
