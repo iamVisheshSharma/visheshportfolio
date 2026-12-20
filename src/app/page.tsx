@@ -21,6 +21,28 @@ import { motion } from "framer-motion";
 const projects = [
   {
     number: "01",
+    name: "Ooredoo Qatar — Sales Point / DMS",
+    type: "Enterprise sales · Multi-device",
+    description:
+      "An internal sales and distribution management application used by Ooredoo teams to support day-to-day business operations across iPad, Android, PAX and SUNMI devices.",
+    contribution:
+      "Implemented a printer-support native module to connect the React Native application with device printing capabilities, supporting the operational needs of the sales workflow.",
+    stack: ["React Native", "iOS", "Android", "Native Modules", "PAX", "SUNMI", "Printing"],
+    visual: "ooredoo",
+  },
+  {
+    number: "02",
+    name: "Djezzy — Customer Service",
+    type: "Enterprise application · Customer onboarding",
+    description:
+      "An internal customer-service application used by Djezzy teams, with mobile-first customer information capture to support customer onboarding.",
+    contribution:
+      "Implemented mobile OCR using Google-powered services to extract customer information from documents. Also designed and integrated mobile analytics, and redesigned additional application sections.",
+    stack: ["React Native", "OCR", "Google Mobile Services", "Mobile Analytics", "UI Redesign"],
+    visual: "djezzy",
+  },
+  {
+    number: "01",
     name: "Showshul",
     type: "Social commerce · Mobile",
     description:
@@ -89,10 +111,11 @@ const capabilities = [
 ];
 
 const experienceHighlights = [
-  "Developing and maintaining production React Native applications.",
-  "Working across Android and iOS, including native-level debugging.",
-  "Building payment and checkout experiences and integrating third-party services.",
-  "Experience with PAX and SUNMI devices, as well as iPad applications.",
+  "Built and maintained enterprise React Native applications supporting internal sales and customer-service operations.",
+  "Delivered a native printer-support module for a multi-device sales application running across iPad, Android, PAX and SUNMI hardware.",
+  "Implemented mobile-first OCR for customer information capture and onboarding using Google-powered mobile services.",
+  "Designed and integrated mobile analytics, and redesigned additional application sections to improve the app experience.",
+  "Worked across Android and iOS, including native-level debugging, third-party integrations and device-specific behaviour.",
 ];
 
 const fadeUp = {
@@ -279,7 +302,7 @@ export default function HomePage() {
             <p className="eyebrow">SELECTED WORK</p>
             <h2>Some things I&apos;ve <span className="gradient-text">worked on.</span></h2>
           </div>
-          <span className="section-count">04 PROJECTS</span>
+          <span className="section-count">06 PROJECTS</span>
         </div>
         <div className="project-grid">
           {projects.map((project, index) => (
@@ -292,14 +315,44 @@ export default function HomePage() {
               variants={fadeUp}
               transition={{ duration: 0.5, delay: index * 0.08 }}
             >
-              <div className="project-image-wrap">
-                <Image
-                  src={project.image}
-                  alt={project.name + " project preview"}
-                  width={720}
-                  height={460}
-                  className="project-image"
-                />
+              <div className={`project-image-wrap ${project.visual ? `project-visual project-visual-${project.visual}` : ""}`}>
+                {project.visual === "ooredoo" ? (
+                  <div className="device-scene" aria-label="Illustrative multi-device sales application visual">
+                    <div className="device-tablet">
+                      <div className="device-screen">
+                        <span className="mock-brand">OOREDOO <i>BUSINESS</i></span>
+                        <span className="mock-title">Sales point</span>
+                        <div className="mock-row"><b>Customer details</b><small>Verified</small></div>
+                        <div className="mock-lines"><i /><i /><i /></div>
+                        <div className="mock-action">Print receipt</div>
+                      </div>
+                    </div>
+                    <div className="device-terminal"><span>SALE</span><b>QAR</b><i /></div>
+                    <div className="visual-label">Illustrative project visual</div>
+                  </div>
+                ) : project.visual === "djezzy" ? (
+                  <div className="ocr-scene" aria-label="Illustrative mobile OCR and analytics visual">
+                    <div className="ocr-phone">
+                      <div className="ocr-topbar"><span>DJEZZY</span><i /></div>
+                      <div className="ocr-document">
+                        <span className="doc-heading">CUSTOMER DOCUMENT</span>
+                        <i /><i /><i /><i />
+                        <div className="ocr-scan" />
+                      </div>
+                      <div className="ocr-status">Text recognized <b>✓</b></div>
+                    </div>
+                    <div className="analytics-float"><span>ONBOARDING</span><strong>OCR</strong><i /><i /><i /></div>
+                    <div className="visual-label">Illustrative project visual</div>
+                  </div>
+                ) : (
+                  <Image
+                    src={project.image}
+                    alt={project.name + " project preview"}
+                    width={720}
+                    height={460}
+                    className="project-image"
+                  />
+                )}
                 <span className="project-number">{project.number}</span>
               </div>
               <div className="project-content">
@@ -330,8 +383,8 @@ export default function HomePage() {
             <span className="experience-icon"><BriefcaseBusiness size={21} /></span>
             <div>
               <p className="eyebrow">PROFESSIONAL EXPERIENCE</p>
-              <h3>React Native development</h3>
-              <p>3.5+ years · Mobile application engineering</p>
+              <h3>React Native Engineer</h3>
+              <p>3.5+ years · Enterprise & customer-facing mobile products</p>
             </div>
           </div>
           <ul className="experience-list">
